@@ -16,8 +16,8 @@ The first phase of this project involves setting up a basic Bluetooth connection
 
 # Setting up the Laptop
 It would be nice to be able to SSH or VNC into the Laptop as well so that I can develop on both devices from my desktop as a central hub. I will set this up next.
-1.	You can find the IP Address of the laptop using the same techniques as the Raspberry Pi remote access setup. 
-2.	You’ll need to set up an SSH server on your Linux laptop. To do this you’ll simply download openSSH with the sudo apt-get install openssh-server command. Once it is finished downloading you can connect to the laptop with Putty with the necessary password and username.
-3.	In order to set up a VNC connection you’ll need to enable vino on your Ubuntu laptop by going to the desktop sharing settings, selecting allow other users to view your desktop, and setting a password. You will also likely need to turn encryption off with the command: gsettings set org.gnome.Vino require-encryption false. On your desktop you can run VNC Viewer, connect to the laptop’s IP Address and put in your VNC password.
+1. You can find the IP Address of the laptop using the same techniques as the Raspberry Pi remote access setup. 
+2. You’ll need to set up an SSH server on your Linux laptop. To do this you’ll simply download openSSH with the sudo apt-get install openssh-server command. Once it is finished downloading you can connect to the laptop with Putty with the necessary password and username.
+3. In order to set up a VNC connection you’ll need to enable vino on your Ubuntu laptop by going to the desktop sharing settings, selecting allow other users to view your desktop, and setting a password. You will also likely need to turn encryption off with the command: gsettings set org.gnome.Vino require-encryption false. On your desktop you can run VNC Viewer, connect to the laptop’s IP Address and put in your VNC password.
 Now you can connect to your laptop over SSH and VNC! I have decided not to set up an over internet connection now, simply because it may not be worth the effort right now.
 
